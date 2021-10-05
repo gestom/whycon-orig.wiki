@@ -1,1 +1,1 @@
-Stuff to fill
+We do not collect any personal data.
